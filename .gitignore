@@ -1,0 +1,6 @@
+*.aliases
+*.lvlps
+*.log
+*.tdms
+*.tdms_index
+/builds/
